@@ -1,0 +1,139 @@
+/* Global */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #111; /* dark theme */
+    margin: 0;
+    padding: 0;
+    color: #FFD700; /* gold text */
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #1A1A1A;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(255, 215, 0, 0.2);
+}
+
+/* Titles */
+h2, h3 {
+    color: #FFD700;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Form */
+.tariff-form {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.tariff-form input {
+    padding: 10px;
+    border: 1px solid #FFD700;
+    border-radius: 6px;
+    width: 180px;
+    background-color: #111;
+    color: #FFD700;
+}
+
+.tariff-form input:focus {
+    border-color: #FFA500;
+    outline: none;
+    box-shadow: 0 0 5px rgba(255, 215, 0, 0.6);
+}
+
+/* Submit Button */
+.tariff-form button {
+    background-color: #FFD700;
+    color: #111;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.tariff-form button:hover {
+    background-color: #FFA500;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th {
+    background-color: #FFD700;
+    color: #111;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #FFD700;
+}
+
+tbody tr:hover {
+    background-color: #222;
+}
+
+/* Delete button */
+.delete-btn {
+    color: #111;
+    background-color: #FF4500;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.delete-btn:hover {
+    background-color: #c23300;
+    color: #fff;
+}
+
+/* Back Button */
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #FFD700;
+    color: #111;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-link:hover {
+    background-color: #FFA500;
+    color: #111;
+}
+
+/* Messages */
+.success {
+    color: #00FF00;
+    font-weight: bold;
+    display: block;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.error {
+    color: #FF3333;
+    font-weight: bold;
+    display: block;
+    text-align: center;
+    margin-bottom: 15px;
+}

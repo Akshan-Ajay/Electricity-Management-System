@@ -1,0 +1,98 @@
+/* Global body */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #121212; /* dark theme */
+    margin: 0;
+    padding: 0;
+    color: #FFD700; /* gold text */
+}
+
+/* Container */
+.container {
+    width: 90%;
+    margin: 40px auto;
+    background-color: #1A1A1A; /* dark card background */
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(255, 215, 0, 0.15); /* subtle gold shadow */
+    border-left: 6px solid #FFD700; /* gold accent bar */
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    color: #FFD700;
+    margin-bottom: 25px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: #1A1A1A;
+    color: #FFD700;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(255,215,0,0.1);
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #333;
+}
+
+th {
+    background-color: #333; /* dark header */
+    color: #FFD700;
+}
+
+tbody tr:hover {
+    background-color: #333333; /* hover effect */
+}
+
+/* Buttons */
+.btn {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.2s;
+    display: inline-block;
+}
+
+.edit {
+    background-color: #28a745; /* green for edit */
+    color: #fff;
+}
+
+.edit:hover {
+    background-color: #1e7e34;
+}
+
+.delete {
+    background-color: #c62828; /* red for delete */
+    color: #fff;
+}
+
+.delete:hover {
+    background-color: #b71c1c;
+}
+
+/* Back Button */
+.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #FFD700;
+    padding: 10px 18px;
+    color: #1A1A1A;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-btn:hover {
+    background-color: #e6c200;
+    color: #121212;
+}

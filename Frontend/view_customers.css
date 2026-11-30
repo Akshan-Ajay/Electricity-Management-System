@@ -1,0 +1,161 @@
+/* Body styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: #FFD700;
+    margin: 0;
+    padding: 0;
+}
+
+/* Page heading */
+h2 {
+    text-align: center;
+    margin-top: 30px;
+    color: #FFD700;
+    font-weight: bold;
+}
+
+/* Search box */
+.search-box {
+    width: 95%;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.search-box input[type=text] {
+    padding: 10px;
+    width: 250px;
+    border-radius: 5px;
+    border: 2px solid #FFD700;
+    background-color: #1A1A1A;
+    color: #FFD700;
+    outline: none;
+    transition: 0.2s;
+}
+
+.search-box input[type=text]:focus {
+    border-color: #FFA500;
+    box-shadow: 0 0 8px rgba(255,215,0,0.7);
+}
+
+.search-box .btn {
+    padding: 10px 15px;
+    margin-left: 5px;
+    border-radius: 5px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.search-box .btn[type="submit"] {
+    background-color: #FFD700;
+    color: #111;
+}
+
+.search-box .btn[type="submit"]:hover {
+    background-color: #FFA500;
+    color: #fff;
+}
+
+.search-box .btn[type="reset"], .search-box a.btn {
+    background-color: #1A1A1A;
+    color: #FFD700;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.search-box .btn[type="reset"]:hover,
+.search-box a.btn:hover {
+    background-color: #FFD700;
+    color: #111;
+}
+
+/* Table styles */
+table {
+    border-collapse: collapse;
+    width: 95%;
+    margin: 20px auto;
+    background-color: #1A1A1A;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(255, 215, 0, 0.2);
+}
+
+th, td {
+    border: 1px solid #FFD700;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #000;
+    color: #FFD700;
+    font-weight: bold;
+}
+
+td {
+    color: #FFD700;
+}
+
+tr:hover {
+    background-color: #222;
+    box-shadow: 0 0 10px rgba(255,215,0,0.4);
+}
+
+/* Action buttons */
+.update-btn {
+    background-color: #FFD700;
+    color: #111;
+    padding: 6px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.update-btn:hover {
+    background-color: #FFA500;
+    color: #fff;
+}
+
+/* Back to dashboard button */
+.back-btn {
+    display: block;
+    width: 180px;
+    text-align: center;
+    margin: 20px auto;
+    padding: 10px 0;
+    border-radius: 5px;
+    background-color: #FFD700;
+    color: #111;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.back-btn:hover {
+    background-color: #FFA500;
+    color: #fff;
+}
+
+/* No data row */
+.no-data {
+    text-align: center;
+    color: #FFA500;
+    font-weight: bold;
+}
+
+/* Responsive table */
+@media (max-width: 768px) {
+    table, th, td {
+        font-size: 14px;
+    }
+    .search-box input[type=text] {
+        width: 180px;
+    }
+    .search-box .btn {
+        padding: 6px 10px;
+        font-size: 14px;
+    }
+}

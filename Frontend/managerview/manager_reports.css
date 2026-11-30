@@ -1,0 +1,64 @@
+body {
+    font-family: "Segoe UI", Arial;
+    background: #f4f7fa;
+}
+
+.report-title {
+    text-align: center;
+    color: #2c3e50;
+    font-size: 28px;
+    margin: 25px 0;
+}
+
+.report-container {
+    width: 80%;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    border: 2px solid #e3eaf2;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.06);
+}
+
+.filter-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+select, input {
+    padding: 10px;
+    border: 2px solid #d6e4f0;
+    border-radius: 10px;
+}
+
+.btn-generate {
+    background: #4a90e2;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-generate:hover {
+    background: #3a78c8;
+}
+
+.report-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.report-table th {
+    background: #4a90e2;
+    color: white;
+    padding: 12px;
+}
+
+.report-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e3eaf2;
+}

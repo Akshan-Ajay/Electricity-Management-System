@@ -1,0 +1,154 @@
+/* Global */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: #FFD700;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #000;
+    color: #FFD700;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* title left, logout right */
+    position: relative;
+    box-shadow: 0 2px 6px rgba(255,215,0,0.3);
+    border-bottom: 3px solid #FFD700;
+}
+
+/* Title left */
+header h2 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: bold;
+    text-align: left;
+}
+
+/* Logo center */
+.admin-info {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+}
+
+.admin-photo {
+    width: 35px;   /* small, neat */
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid #FFD700;
+    object-fit: cover;
+}
+
+/* Logout right */
+.logout-btn a {
+    text-decoration: none;
+    color: black;
+    background-color: #FFD700;
+    padding: 8px 16px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.logout-btn a:hover {
+    background-color: #FFA500;
+}
+
+/* Admin Name Section */
+.admin-photo-section {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.admin-photo-section h2 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #FFD700;
+}
+
+/* Container for cards */
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 cards per row */
+    grid-auto-rows: 150px; /* uniform height */
+    gap: 25px;
+    padding: 20px 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Each dashboard card */
+.card {
+    background-color: #1A1A1A;
+    border: 2px solid #FFD700;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    transition: 0.3s;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(255, 215, 0, 0.15);
+}
+
+/* Card link styling */
+.card a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #FFD700;
+    font-weight: bold;
+    display: block;
+    transition: 0.2s;
+}
+
+/* Hover effect */
+.card:hover {
+    transform: translateY(-5px);
+    background-color: #000;
+    box-shadow: 0 0 20px 3px rgba(255, 215, 0, 0.6);
+    animation: pulse 1.5s infinite;
+}
+
+/* Hover text color change */
+.card:hover a {
+    color: #fff;
+}
+
+/* Electric pulse animation effect */
+@keyframes pulse {
+    0% { box-shadow: 0 0 10px rgba(255,215,0,0.2); }
+    50% { box-shadow: 0 0 20px rgba(255,215,0,0.5); }
+    100% { box-shadow: 0 0 10px rgba(255,215,0,0.2); }
+}
+
+/* Responsive for tablets */
+@media (max-width: 1024px) {
+    .container {
+        grid-template-columns: repeat(3, 1fr);
+        grid-auto-rows: 150px;
+    }
+}
+
+/* Responsive for mobiles */
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 150px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 150px;
+    }
+}

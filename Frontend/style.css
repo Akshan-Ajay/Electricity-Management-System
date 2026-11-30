@@ -1,0 +1,99 @@
+/* Global */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: #FFD700;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Container */
+.container {
+    background-color: #1A1A1A;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(255, 215, 0, 0.15);
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Heading */
+h2 {
+    color: #FFD700;
+    border-bottom: 2px solid #FFD700;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* Customer dropdown */
+select {
+    padding: 8px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #FFD700;
+    background-color: #111;
+    color: #FFD700;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #FFD700;
+    text-align: center;
+}
+
+th {
+    background-color: #000;
+    color: #FFD700;
+}
+
+/* Paid / Unpaid status */
+.paid {
+    color: #00FF00; /* brighter green */
+    font-weight: bold;
+}
+
+.unpaid {
+    color: #FF4500; /* bright red */
+    font-weight: bold;
+}
+
+/* Back link button */
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    padding: 8px 15px;
+    background: #FFD700;
+    color: #000;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.back-link:hover {
+    background-color: #FFA500;
+    color: #111;
+}
+
+/* Responsive table */
+@media (max-width: 768px) {
+    table, th, td {
+        font-size: 14px;
+    }
+    h2 {
+        font-size: 22px;
+    }
+    select {
+        font-size: 14px;
+    }
+}

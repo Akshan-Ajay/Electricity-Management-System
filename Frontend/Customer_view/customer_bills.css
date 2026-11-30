@@ -1,0 +1,156 @@
+/* =========================
+   Global
+========================= */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffde7;   /* light yellow like dashboard */
+    color: #5d4037;
+    margin: 0;
+    padding: 0;
+}
+
+/* =========================
+   Header
+========================= */
+header {
+    background-color: #ffffff;
+    color: #f9a825;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 6px rgba(249,168,37,0.3);
+    border-bottom: 3px solid #f9a825;
+}
+header .logo {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+header h2 {
+    margin-left: 15px;
+    font-size: 24px;
+    color: #f57f17;
+    font-weight: bold;
+}
+.logout-btn a {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #f9a825;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+.logout-btn a:hover {
+    background-color: #f57f17;
+}
+
+/* =========================
+   Table
+========================= */
+table {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border: 2px solid #f9a825;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(249,168,37,0.2);
+    overflow: hidden;
+}
+th, td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #f9a82533;
+}
+th {
+    background-color: #f9a825;
+    color: #ffffff;
+    font-weight: bold;
+}
+tr:nth-child(even) {
+    background-color: #fff8e1;
+}
+tr:hover {
+    background-color: #fff3c4;
+    transition: 0.2s ease;
+}
+
+/* =========================
+   Action Buttons
+========================= */
+.btn-pay {
+    background-color: #ffa726;
+    color: #fff;
+    padding: 5px 12px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.btn-pay:hover {
+    background-color: #fb8c00;
+}
+.btn-view {
+    background-color: white;
+    color: black;
+    padding: 5px 12px;
+    border-radius: 45px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.btn-view:hover {
+    background-color: white;
+}
+.btn-back {
+    background-color: #f9a825;
+    color: #fff;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.btn-back:hover {
+    background-color: #f57f17;
+}
+
+/* =========================
+   Footer
+========================= */
+footer {
+    background-color: #f9a825 !important;   /* Golden yellow */
+    color: #ffffff !important;               /* White text */
+    padding: 25px 40px;
+    text-align: center;
+    border-top: 3px solid #f57f17;
+    box-shadow: 0 -3px 10px rgba(0,0,0,0.15);
+    font-family: Arial, sans-serif;
+}
+footer .footer-content p {
+    margin: 6px 0;
+}
+footer .footer-content strong {
+    font-size: 16px;
+    font-weight: bold;
+}
+footer .copyright {
+    font-size: 12px;
+    opacity: 0.85;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 1024px) {
+    table { width: 95%; }
+    header h2 { font-size: 22px; }
+}
+@media (max-width: 768px) {
+    th, td { font-size: 14px; padding: 10px; }
+    header h2 { font-size: 20px; }
+}
+@media (max-width: 480px) {
+    th, td { font-size: 12px; padding: 8px; }
+    header h2 { font-size: 18px; }
+    .logout-btn a { padding: 6px 12px; font-size: 14px; }
+}

@@ -1,0 +1,41 @@
+body {
+    background: #f7f7f7;
+    padding: 20px;
+    font-family: "Segoe UI";
+    color: #333;
+}
+
+.meter-container {
+    max-width: 1200px;
+    margin: auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 6px solid #d4a300;
+    box-shadow: 0 6px 18px rgba(255,200,0,0.2);
+}
+
+h2 {
+    text-align: center;
+    color: #d4a300;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #ffe37a;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background: #f0f0f0;
+}

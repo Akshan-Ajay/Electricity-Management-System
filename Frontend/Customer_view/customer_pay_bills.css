@@ -1,0 +1,103 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    background-color: #f7f7f7;
+    height: 100%;
+}
+
+.page-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    background-color: #fff;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #d4a300;
+}
+
+header .logo {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    margin-right: 12px;
+}
+
+header h2 { color: #d4a300; font-size: 24px; }
+
+.logout-btn a {
+    text-decoration: none;
+    color: #fff;
+    background-color: #d4a300;
+    padding: 8px 16px;
+    border-radius: 6px;
+}
+
+.logout-btn a:hover { background-color: #b89000; }
+
+.payment-container {
+    background: #fff;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 12px;
+    border-left: 6px solid #d4a300;
+    width: 420px;
+    max-width: 95%;
+    flex: 1;
+}
+
+.bill-info {
+    background: #fffef4;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 5px solid #d4a300;
+    margin-bottom: 20px;
+}
+
+input[type="text"], input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+input[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: #d4a300;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover { background-color: #b89000; }
+
+footer {
+    background-color: #d4a300;
+    color: #fff;
+    text-align: center;
+    padding: 25px 40px;
+}
+
+/* Back Link */
+a.back {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    color: #d4a300;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+a.back:hover {
+    color: #b89000;
+}

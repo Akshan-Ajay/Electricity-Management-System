@@ -1,0 +1,19 @@
+# Environment & local config secrets
+.env
+*.local.php
+config.local.php
+
+# Logs & temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+Thumbs.db
+.DS_Store
+
+# IDE / editor folders
+.vscode/
+.idea/
+
+# Optional local uploads if generated at runtime (remove if sample photos must be tracked)
+# uploads/*

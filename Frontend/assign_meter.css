@@ -1,0 +1,159 @@
+/* Global */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111; /* dark background */
+    color: #FFD700; /* yellow text */
+    margin: 0;
+    padding: 0;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin: 40px auto;
+    background-color: #1A1A1A;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(255, 215, 0, 0.2);
+    border-top: 5px solid #FFD700;
+}
+
+/* Page titles */
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #FFD700;
+}
+
+/* Form styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+/* Labels */
+label {
+    font-weight: bold;
+    color: #FFD700;
+}
+
+/* Select inputs */
+select {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #FFD700;
+    background-color: #000;
+    color: #FFD700;
+    outline: none;
+    transition: 0.2s;
+}
+
+select:focus {
+    border-color: #FFA500;
+    box-shadow: 0 0 5px #FFA500;
+}
+
+/* Buttons */
+button {
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Assign button */
+button[name="assignMeter"] {
+    background-color: #FFD700;
+    color: #000;
+}
+
+button[name="assignMeter"]:hover {
+    background-color: #FFA500;
+    color: #000;
+}
+
+/* Add Meter button */
+.add-meter-btn {
+    background-color: grey;
+    color: #fff;
+}
+
+.add-meter-btn:hover {
+    background-color: yellow;
+}
+
+/* Messages */
+.msg {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.msg.success {
+    color: #00FF00;
+}
+
+.msg.error {
+    color: #FF4500;
+}
+
+/* Table styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #1A1A1A;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #FFD700;
+}
+
+th {
+    background-color: #000;
+    color: #FFD700;
+}
+
+tbody tr:hover {
+    background-color: #333;
+}
+
+/* Action link */
+a.action {
+    color: #FF4500;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a.action:hover {
+    text-decoration: underline;
+}
+
+/* Back link */
+a[href*="dashboard"] {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #FFD700;
+    color: #000;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+a[href*="dashboard"]:hover {
+    background-color: #FFA500;
+}

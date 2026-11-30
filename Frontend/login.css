@@ -1,0 +1,86 @@
+/* Global reset */
+body {
+    font-family: Arial, sans-serif;
+    background: #111; /* dark background */
+    color: #FFD700;   /* yellow text for highlights */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container */
+.container {
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    background: #1A1A1A; /* dark card background */
+    border: 2px solid #FFD700; /* yellow border */
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(255,215,0,0.2);
+    text-align: center;
+}
+
+/* Headings */
+.container h2 {
+    margin-bottom: 25px;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* Form inputs */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #FFD700;
+    background-color: #222;
+    color: #FFD700;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #FFA500;
+    box-shadow: 0 0 5px #FFA500;
+}
+
+/* Submit button */
+input[type=submit] {
+    background-color: #FFD700;
+    color: #000;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+input[type=submit]:hover {
+    background-color: #FFA500;
+}
+
+/* Error message */
+.error {
+    color: #FF4C4C;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Register link */
+.register-link {
+    margin-top: 15px;
+}
+
+.register-link a {
+    color: #FFD700;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-link a:hover {
+    color: #FFA500;
+}

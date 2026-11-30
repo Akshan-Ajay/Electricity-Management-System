@@ -1,0 +1,143 @@
+/* Global body */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #111; /* dark/industrial background */
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    background: #1a1a1a;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(255, 255, 0, 0.2);
+    border-left: 6px solid #ffcc00; /* high voltage yellow accent */
+}
+
+/* Headings */
+h2 {
+    text-align: center;
+    color: #ffcc00;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #1a1a1a;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+th {
+    background: #ffcc00;
+    color: #111;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+td {
+    border-bottom: 1px solid #333;
+}
+
+/* Row hover */
+tbody tr:hover {
+    background-color: #222;
+    transition: 0.2s;
+}
+
+/* Form inside table */
+table form {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+table select {
+    padding: 5px;
+    border-radius: 4px;
+    border: 1px solid #ffcc00;
+    background: #111;
+    color: #ffcc00;
+    font-weight: bold;
+}
+
+table input[type="submit"] {
+    padding: 5px 10px;
+    background: #ff0000;
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.2s;
+}
+
+table input[type="submit"]:hover {
+    background: #cc0000;
+}
+
+/* Type labels */
+td:nth-child(6) {
+    font-weight: bold;
+    color: #ffcc00;
+}
+
+/* Status labels */
+td:nth-child(5) {
+    font-weight: bold;
+}
+
+/* Back link button */
+.back-link {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    padding: 8px 15px;
+    background: #FFD700;
+    color: #000;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.back-link:hover {
+    background-color: #FFA500;
+    color: #111;
+}
+/* Scrollable table for small screens */
+@media (max-width: 900px) {
+    table, tbody, tr, td, th {
+        display: block;
+    }
+    tr {
+        margin-bottom: 15px;
+        border-bottom: 2px solid #333;
+    }
+    td, th {
+        padding: 10px;
+        text-align: right;
+        position: relative;
+    }
+    td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 10px;
+        font-weight: bold;
+        color: #ffcc00;
+        text-transform: uppercase;
+    }
+}

@@ -1,0 +1,155 @@
+/* -------------------------------
+   GLOBAL STYLING
+--------------------------------*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: #FFD700;
+    margin: 0;
+    padding: 0;
+}
+
+/* -------------------------------
+   FORM CONTAINER
+--------------------------------*/
+.container {
+    max-width: 450px;
+    margin: 60px auto;
+    background-color: #1A1A1A;
+    padding: 35px 30px;
+    border-radius: 12px;
+    border: 2px solid #FFD700;
+    box-shadow: 0 4px 15px rgba(255, 215, 0, 0.15);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.container:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px 3px rgba(255, 215, 0, 0.6);
+    animation: pulse 1.5s infinite;
+}
+
+/* -------------------------------
+   FORM HEADING
+--------------------------------*/
+h2 {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    color: #FFD700;
+}
+
+/* -------------------------------
+   FORM ELEMENTS
+--------------------------------*/
+label {
+    display: block;
+    text-align: left;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #FFD700;
+}
+
+input[type="text"],
+input[type="date"] {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 16px;
+    border: 1px solid #FFD700;
+    border-radius: 8px;
+    background-color: #111;
+    color: #FFD700;
+    outline: none;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus {
+    border-color: #FFA500;
+    box-shadow: 0 0 8px rgba(255,215,0,0.4);
+}
+
+/* -------------------------------
+   BUTTON
+--------------------------------*/
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #111;
+    background-color: #FFD700;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+
+button:hover {
+    background-color: #FFA500;
+    transform: translateY(-2px);
+}
+
+/* -------------------------------
+   MESSAGE
+--------------------------------*/
+.msg {
+    font-weight: bold;
+    margin: 15px 0;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    background-color: #000;
+    color: #FFD700;
+    box-shadow: 0 2px 10px rgba(255,215,0,0.15);
+}
+
+/* -------------------------------
+   BACK LINK
+--------------------------------*/
+a {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    font-weight: bold;
+    color: #FFD700;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #FFA500;
+}
+
+/* -------------------------------
+   ELECTRIC PULSE ANIMATION
+--------------------------------*/
+@keyframes pulse {
+    0% { box-shadow: 0 0 10px rgba(255,215,0,0.2); }
+    50% { box-shadow: 0 0 20px rgba(255,215,0,0.5); }
+    100% { box-shadow: 0 0 10px rgba(255,215,0,0.2); }
+}
+
+/* -------------------------------
+   RESPONSIVE
+--------------------------------*/
+@media (max-width: 480px) {
+    .container {
+        padding: 25px 20px;
+        margin: 40px 10px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    input[type="text"],
+    input[type="date"],
+    button {
+        font-size: 15px;
+        padding: 10px;
+    }
+}

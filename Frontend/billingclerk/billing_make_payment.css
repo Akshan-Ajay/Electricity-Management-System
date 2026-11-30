@@ -1,0 +1,151 @@
+/* =========================
+   Global Styles
+========================= */
+body {
+    font-family: "Roboto", Arial, sans-serif;
+    background: linear-gradient(135deg, #f0f4ff, #d9e1ff);
+    color: #333;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+/* =========================
+   Container
+========================= */
+.container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #6a0dad;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   Messages
+========================= */
+.msg {
+    text-align: center;
+    margin-bottom: 15px;
+    padding: 10px 15px;
+    border-radius: 6px;
+    background-color: #f0f0f0;
+    font-weight: bold;
+}
+
+/* =========================
+   Table Styles
+========================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+
+table th,
+table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+    background-color: #6a0dad;
+    color: #fff;
+}
+
+table tr:nth-child(even) {
+    background-color: #f4f4f8;
+}
+
+table tr:hover {
+    background-color: #e0d4ff;
+}
+
+/* =========================
+   Form Styles
+========================= */
+form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+form input[type="number"],
+form select,
+form button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+form input[type="number"]:focus,
+form select:focus {
+    border-color: #6a0dad;
+    outline: none;
+    box-shadow: 0 0 6px rgba(106,0,218,0.3);
+}
+
+form button {
+    background-color: #6a0dad;
+    color: #fff;
+    font-weight: bold;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+form button:hover {
+    background-color: #4b0073;
+}
+
+/* =========================
+   Links
+========================= */
+a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #6a0dad;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    form input[type="number"],
+    form select,
+    form button {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    table th, table td {
+        padding: 8px;
+    }
+}

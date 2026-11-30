@@ -1,0 +1,126 @@
+/* =========================
+   Global + Page Wrapper
+========================= */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fffde7;
+    color: #5d4037;
+}
+
+/* Flex wrapper to make footer sticky */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* ensures body takes full viewport height */
+}
+
+.history-container {
+    flex: 1; /* takes all remaining space so footer stays at bottom */
+}
+
+/* =========================
+   Header
+========================= */
+header {
+    background-color: #ffffff;
+    color: #f9a825;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 6px rgba(249,168,37,0.3);
+    border-bottom: 3px solid #f9a825;
+}
+header .logo {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+.logout-btn a {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #f9a825;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+.logout-btn a:hover {
+    background-color: #f57f17;
+}
+
+/* =========================
+   Table
+========================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+th, td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #f9a82533;
+}
+th {
+    background-color: #f9a825;
+    color: #fff;
+    font-weight: bold;
+}
+tr:nth-child(even) {
+    background-color: #fff8e1;
+}
+tr:hover {
+    background-color: #fff3c4;
+    transition: 0.2s ease;
+}
+
+/* =========================
+   Buttons
+========================= */
+.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #f9a825;
+    color: #fff;
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+.back-btn:hover {
+    background-color: #f57f17;
+}
+
+/* =========================
+   Footer
+========================= */
+footer {
+    background-color: #f9a825;
+    color: #ffffff;
+    padding: 25px 40px;
+    text-align: center;
+    font-size: 14px;
+    border-top: 3px solid #f57f17;
+    box-shadow: 0 -3px 10px rgba(0,0,0,0.15);
+    flex-shrink: 0; /* ensures footer doesn't shrink */
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 1024px) {
+    .history-container { width: 95%; }
+    th, td { font-size: 14px; padding: 10px; }
+}
+@media (max-width: 768px) {
+    th, td { font-size: 14px; padding: 8px; }
+}
+@media (max-width: 480px) {
+    th, td { font-size: 12px; padding: 6px; }
+    .back-btn { padding: 6px 12px; font-size: 14px; }
+}

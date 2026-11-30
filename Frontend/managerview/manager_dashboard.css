@@ -1,0 +1,136 @@
+/* -------------------------------
+   GLOBAL STYLING
+--------------------------------*/
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: #eef2f7;
+    margin: 0;
+    padding: 0;
+    color: #1e2a38;
+}
+
+/* -------------------------------
+   HEADER
+--------------------------------*/
+header {
+    background:white;
+    padding: 18px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    gap: 20px;
+    color: white;
+    border-bottom: 4px solid #1e2a38;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.25);
+}
+
+.logo {
+    width: 70px;                      /* Bigger, stronger visual weight */
+    height: auto;
+    object-fit: contain;
+    filter: none;                     /* Remove unnecessary brightness filter */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 28px;
+    letter-spacing: 1px;
+    font-weight: 700;
+}
+
+/* -------------------------------
+   MANAGER NAME
+--------------------------------*/
+.admin-photo-section {
+    text-align: center;
+    margin: 35px 0;
+}
+
+.admin-photo-section h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1e2a38;
+    letter-spacing: 0.5px;
+}
+
+/* -------------------------------
+   GRID CONTAINER
+--------------------------------*/
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    padding: 0 60px;
+    margin-bottom: 50px;
+}
+
+/* -------------------------------
+   CARD STYLE
+--------------------------------*/
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 5px;
+    text-align: center;
+    border-left: 5px solid #1e2a38;
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.16);
+    border-left-color: #1e2a38;
+}
+
+.card a {
+    font-size: 20px;
+    font-weight: 650;
+    color: #1e2a38;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.card:hover a {
+    color: #3d6cb9;
+}
+
+/* -------------------------------
+   LOGOUT BUTTON
+--------------------------------*/
+.logout a {
+    display: block;
+    width: 200px;
+    margin: 20px auto 40px;
+    padding: 12px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    background: #1e2a38;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.logout a:hover {
+    background: #274a78;
+}
+
+/* -------------------------------
+   RESPONSIVE LAYOUT
+--------------------------------*/
+@media (max-width: 1024px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 0 40px;
+    }
+}
+
+@media (max-width: 600px) {
+    .container {
+        grid-template-columns: 1fr;
+        padding: 0 20px;
+    }
+}

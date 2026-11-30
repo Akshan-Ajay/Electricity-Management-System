@@ -1,0 +1,181 @@
+/* =========================
+   Global Styles
+========================= */
+body {
+    font-family: "Roboto", Arial, sans-serif;
+    background: linear-gradient(135deg, #f0f4ff, #d9e1ff);
+    color: #333;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #6a0dad;
+    margin-bottom: 25px;
+}
+
+/* =========================
+   Search Form
+========================= */
+.search-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.search-form label {
+    font-weight: bold;
+    margin-right: 5px;
+}
+
+.search-form input[type="text"] {
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    flex: 1;
+    min-width: 200px;
+}
+
+.search-form button,
+.search-form a {
+    padding: 10px 16px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.25s;
+}
+
+.search-form button {
+    background-color: #6a0dad;
+    color: #fff;
+    border: none;
+}
+
+.search-form button:hover {
+    background-color: #4b0073;
+}
+
+.search-form a {
+    background-color: #ddd;
+    color: #333;
+}
+
+.search-form a:hover {
+    background-color: #bbb;
+}
+
+/* =========================
+   Table Styles
+========================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table th,
+table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+    background-color: #6a0dad;
+    color: #fff;
+}
+
+table tr:nth-child(even) {
+    background-color: #f4f4f8;
+}
+
+table tr:hover {
+    background-color: #e0d4ff;
+}
+
+/* Status Styles */
+.status-paid {
+    color: green;
+    font-weight: bold;
+}
+
+.status-unpaid {
+    color: red;
+    font-weight: bold;
+}
+
+/* Pay Button */
+.pay-btn {
+    display: inline-block;
+    padding: 8px 14px;
+    background-color: #6a0dad;
+    color: #fff;
+    border-radius: 6px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+.pay-btn:hover {
+    background-color: #4b0073;
+}
+
+/* =========================
+   Links
+========================= */
+a {
+    color: #6a0dad;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   Responsive
+========================= */
+@media (max-width: 1024px) {
+    .container {
+        width: 95%;
+    }
+    .search-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+
+@media (max-width: 480px) {
+    table th, table td {
+        padding: 8px;
+        font-size: 13px;
+    }
+
+    .search-form input[type="text"],
+    .search-form button,
+    .search-form a {
+        width: 100%;
+    }
+
+    .pay-btn {
+        padding: 6px 10px;
+        font-size: 13px;
+    }
+}

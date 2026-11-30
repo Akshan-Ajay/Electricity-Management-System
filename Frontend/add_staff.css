@@ -1,0 +1,98 @@
+/* Global body */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #121212; /* dark theme */
+    margin: 0;
+    padding: 0;
+    color: #FFD700; /* gold text */
+}
+
+/* Container */
+.container {
+    width: 400px;
+    max-width: 90%;
+    margin: 50px auto;
+    background-color: #1A1A1A; /* dark card */
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(255, 215, 0, 0.15); /* subtle gold shadow */
+    border-left: 6px solid #FFD700; /* gold accent bar */
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    color: #FFD700;
+    margin-bottom: 20px;
+}
+
+/* Form */
+.staff-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.staff-form input,
+.staff-form select,
+.staff-form button {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #333;
+    outline: none;
+}
+
+.staff-form input,
+.staff-form select {
+    background-color: #1E1E1E;
+    color: #FFD700;
+}
+
+.staff-form input:focus,
+.staff-form select:focus {
+    border-color: #FFD700;
+    box-shadow: 0 0 5px rgba(255, 215, 0, 0.5);
+}
+
+/* Button */
+.staff-form button {
+    background-color: #FFD700;
+    color: #1A1A1A;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.staff-form button:hover {
+    background-color: #e6c200;
+}
+
+/* Links */
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    text-decoration: none;
+    color: #FFD700;
+    font-weight: bold;
+}
+
+.back-link:hover {
+    color: #e6c200;
+    text-decoration: underline;
+}
+
+/* Messages */
+.success {
+    color: #1b5e20;
+    font-weight: bold;
+    text-align: center;
+}
+
+.error {
+    color: #c62828;
+    font-weight: bold;
+    text-align: center;
+}

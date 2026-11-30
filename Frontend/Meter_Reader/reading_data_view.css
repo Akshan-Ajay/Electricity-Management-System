@@ -1,0 +1,109 @@
+/* ----------------------------------
+   GLOBAL THEME VARIABLES (TEAL UI)
+---------------------------------- */
+:root {
+    --primary-color: #008080;      /* Modern Teal */
+    --secondary-color: #333333;    /* Dark Charcoal */
+    --accent-color: #FF8C00;       /* Soft Orange */
+    --bg-color: #f5f5f5;           /* Light Grey Background */
+    --card-bg-color: #ffffff;      /* White Cards */
+    --border-color: #dddddd;       /* Light Grey Border */
+}
+
+/* ----------------------------------
+   PAGE BASE
+---------------------------------- */
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: 'Arial', sans-serif;
+    background: var(--bg-color);
+    color: var(--secondary-color);
+}
+
+/* ----------------------------------
+   PAGE TITLE
+---------------------------------- */
+h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--primary-color);
+    margin-bottom: 25px;
+}
+
+/* ----------------------------------
+   TABLE WRAPPER (CARD STYLE)
+---------------------------------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card-bg-color);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+/* ----------------------------------
+   TABLE HEADERS
+---------------------------------- */
+th {
+    background: var(--primary-color);
+    color: white;
+    padding: 14px;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+/* ----------------------------------
+   TABLE CELLS
+---------------------------------- */
+td {
+    padding: 12px;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--secondary-color);
+}
+
+/* Remove last border */
+tr:last-child td {
+    border-bottom: none;
+}
+
+/* ----------------------------------
+   ROW HOVER EFFECT
+---------------------------------- */
+tr:hover {
+    background: rgba(0, 128, 128, 0.08);
+    transition: 0.2s;
+}
+
+/* ----------------------------------
+   STATUS COLORS
+---------------------------------- */
+td:nth-child(9) {
+    font-weight: bold;
+}
+
+td:nth-child(9)[data-status="Pending"] {
+    color: #CC0000;
+}
+
+td:nth-child(9)[data-status="Approved"] {
+    color: #00A300;
+}
+
+td:nth-child(9)[data-status="Rejected"] {
+    color: #b56500;
+}
+
+/* ----------------------------------
+   MOBILE RESPONSIVE
+---------------------------------- */
+@media (max-width: 768px) {
+    table {
+        font-size: 14px;
+    }
+    th, td {
+        padding: 10px;
+    }
+}

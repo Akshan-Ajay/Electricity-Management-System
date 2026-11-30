@@ -1,0 +1,109 @@
+/* Global Body */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #0a0a0a; /* Dark background for high voltage effect */
+    color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container */
+.container {
+    max-width: 500px;
+    margin: 50px auto;
+    background: #111; /* Slightly lighter dark container */
+    padding: 30px;
+    border-radius: 10px;
+    border-left: 6px solid #ffeb3b; /* Neon yellow accent for high voltage */
+    box-shadow: 0 0 15px #ffeb3b, 0 0 30px #ffeb3b inset;
+}
+
+/* Headings */
+h2 {
+    color: #ffeb3b;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+label {
+    font-weight: bold;
+    color: #fdd835;
+    margin-bottom: 5px;
+}
+
+input[type="text"],
+input[type="email"] {
+    padding: 10px;
+    border: 1px solid #333;
+    border-radius: 6px;
+    background: #222;
+    color: #fff;
+    transition: 0.3s;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus {
+    border-color: #ffeb3b;
+    outline: none;
+    box-shadow: 0 0 10px #ffeb3b;
+}
+
+/* Submit Button */
+button[type="submit"] {
+    background-color: #ffeb3b;
+    color: #111;
+    font-weight: bold;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    text-transform: uppercase;
+    box-shadow: 0 0 10px #ffeb3b, 0 0 20px #fdd835 inset;
+}
+
+button[type="submit"]:hover {
+    background-color: #fdd835;
+    box-shadow: 0 0 15px #fdd835, 0 0 25px #ffeb3b inset;
+}
+
+/* Messages */
+.success {
+    color: #00ffea; /* Neon cyan success */
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-shadow: 0 0 5px #00ffea;
+}
+
+.error {
+    color: #ff1744; /* Neon red error */
+    font-weight: bold;
+    margin-bottom: 15px;
+    text-shadow: 0 0 5px #ff1744;
+}
+
+/* Back Button */
+.back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #ffeb3b;
+    color: #111;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    text-shadow: 0 0 5px #ffeb3b;
+    transition: 0.3s;
+}
+
+.back-btn:hover {
+    background: #fdd835;
+    box-shadow: 0 0 10px #fdd835, 0 0 20px #ffeb3b inset;
+}
